@@ -1,0 +1,2 @@
+# ignore `.git_backup/' directory and its contents anywhere in the worktree
+**/.git_backup/
