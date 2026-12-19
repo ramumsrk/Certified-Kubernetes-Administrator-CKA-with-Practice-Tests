@@ -1,0 +1,1 @@
+# 42. Certification Tips - Imperative Commands with Kubectl

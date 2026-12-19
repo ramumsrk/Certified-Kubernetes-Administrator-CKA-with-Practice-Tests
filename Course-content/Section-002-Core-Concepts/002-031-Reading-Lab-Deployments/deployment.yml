@@ -1,0 +1,23 @@
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+    name: nginx-deployment
+    namespace: default
+    labels:
+        app: nginx-app
+spec:
+    replicas: 4
+    selector:
+        matchLabels:
+            app: nginx-app
+    template:
+            metadata:
+                name: nginx-pod
+                namespace: default
+                labels:
+                    app: nginx-app
+            spec:
+                containers:
+                - name: nginx-container
+                  image: docker.io/library/nginx:1.31.11-alpine3.24-slim
